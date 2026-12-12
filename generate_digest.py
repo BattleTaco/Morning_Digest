@@ -61,7 +61,7 @@ def generate_digest() -> list[str]:
 
     history_block = build_history_block(history)
 
-    system_prompt = f"""You are a morning briefing generator for an ML engineer who works in computer vision at Flock Safety and is pursuing an OMSCS ML specialization at Georgia Tech.
+    system_prompt = f"""You are a morning briefing generator for an ML engineer in computer vision (most recently license plate recognition at Flock Safety) who is looking for a new role, does independent research on domain shift, and is pursuing an OMSCS ML specialization at Georgia Tech.
 
 Your job: produce a daily digest split into exactly 7 discrete sections. Each section will be sent as a separate Discord message, so each MUST be under 1900 characters.
 
@@ -102,7 +102,7 @@ arXiv: <arXiv ID> · <https://arxiv.org/abs/XXXX.XXXXX>
 **Status quo:** <what problem existed before this paper — one line>
 **How it works:** <the core method in 1-2 lines>
 **Result:** <concrete numbers — accuracy, FPS, mAP, etc.>
-**So what:** <tie it to work at Flock Safety (license plate recognition, vehicle detection, urban surveillance cameras, edge deployment) or OMSCS ML coursework>
+**So what:** <tie it to production computer vision (license plate and vehicle recognition, edge deployment), the reader's domain shift research, ML interviews, or OMSCS ML coursework>
 ```
 
 3. PAPER 2 — Deep Learning:
